@@ -1,0 +1,687 @@
+Year,Allotment,Name of College,Branch,SM,EZ,MU,LA,DV,VK,BH,BX,KN,KU,SC,ST,EW,Other Categories
+2025,1, Kelappaji College of Agricultural Engineering and Food Technology Tavanur,B.Tech. (Agrl. Engg.),16371.0,19141.0,18624.0,25909.0,25244.0,18341.0,18187.0,999999.0,29726.0,999999.0,45138.0,61142.0,50472,PT:36
+2025,1,Government College of Engineering Kannur,Civil Engineering,12780.0,17817.0,16338.0,32579.0,18699.0,17254.0,17730.0,26360.0,999999.0,999999.0,48835.0,48823.0, 32587,FW:10376
+2025,1,"Government Rajiv Gandhi Institute of 
+Technology Kottayam ",Civil Engineering,13080.0,14531.0,14430.0,24582.0,52699.0,14269.0,14560.0,14173.0,31511.0,999999.0,41180.0,53974.0,22978,CC:26 FW:10273
+2025,1," ""Mar Athanasius College of Engineering Kothamangalam""",Civil Engineering,13132.0,15422.0,15099.0,29275.0,44162.0,17115.0,17392.0,17151.0,44564.0,43775.0,49461.0,61172.0,-,FW:11511
+2025,1,N S S College of Engineering Palakkad,Civil Engineering,13129.0,19904.0,16534.0,37278.0,51396.0,20034.0,17963.0,19122.0,32466.0,999999.0,49400.0,60625.0,29015,FW:11292
+2025,1,Government Engineering College Palakkad,Civil Engineering,12140.0,18257.0,16331.0,43928.0,44369.0,20291.0,19724.0,22864.0,36863.0,999999.0,46718.0,42167.0,39597,FW:13045
+2025,1,Government Engineering College Thrissur,Civil Engineering,8797.0,10069.0,9362.0,21723.0,28231.0,9996.0,9885.0,17189.0,15104.0,45725.0,28271.0,50130.0,16402,FW:6719 SD:18994 XS:9324
+2025,1,T K M College of Engineering Kollam ,Civil Engineering,9896.0,11775.0,10690.0,18382.0,37246.0,12309.0,11916.0,15210.0,19555.0,58070.0,34595.0,54949.0,-,"FW:7634 , SD:40916"
+2025,1,Government Engineering College Barton Hill Thiruvananthapuram,Civil Engineering,11459.0,13000.0,12527.0,19769.0,41816.0,14542.0,12962.0,14677.0,999999.0,56198.0,35885.0,54542.0,18329,FW:8368
+2025,1," ""College of Engineering Thiruvananthapuram""",Civil Engineering,5059.0,6642.0,5977.0,9716.0,21976.0,6541.0,5808.0,8021.0,14388.0,12328.0,23164.0,43744.0,12090,
+2025,1,College of Engineering of Aranmula Pathanamthitta,Civil Engineering,63849.0,64926.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,66445.0,999999.0,-,
+2025,1, College of Engineering Muttathara Thiruvananthapuram,Civil Engineering,37280.0,45572.0,40117.0,44294.0,999999.0,45315.0,44553.0,999999.0,999999.0,999999.0,60568.0,66261.0,63059,
+2025,1, College of Engineering Kidangoor KOTTAYAM,Civil Engineering,36409.0,49240.0,53471.0,56760.0,56744.0,39768.0,43054.0,999999.0,999999.0,999999.0,65893.0,64219.0,49125,
+2025,1,LBS College of Engineering Kasaragod ,Civil Engineering,38554.0,45028.0,43988.0,999999.0,999999.0,44780.0,39061.0,66140.0,999999.0,999999.0,999999.0,64414.0,41699,"FW:27615, MG:50440"
+2025,1,LBS Institute of Technology for Women Thiruvananthapuram,Civil Engineering,20897.0,22661.0,23870.0,28341.0,999999.0,21681.0,29737.0,999999.0,999999.0,999999.0,52231.0,58391.0,48535,"FW:16434, MG:31451"
+2025,1,College of Engineering Pathanapuram Kollam,Civil Engineering,52331.0,55990.0,57565.0,59888.0,63411.0,52713.0,62351.0,63845.0,999999.0,999999.0,61983.0,999999.0,54294,
+2025,1," ""College of Engineering and Management  Punnnapra""",Civil Engineering,60649.0,999999.0,66199.0,999999.0,999999.0,999999.0,66510.0,62732.0,999999.0,999999.0,63197.0,65189.0,-,
+2025,1,College of Engineering Trikaripur,Civil Engineering,47874.0,55434.0,57808.0,999999.0,999999.0,50351.0,48932.0,999999.0,999999.0,999999.0,58122.0,999999.0,58943,FW:30643
+2025,1,College of Engineering Thalassery Kannur,Civil Engineering,30632.0,36808.0,38208.0,999999.0,999999.0,31822.0,31765.0,999999.0,49140.0,999999.0,67298.0,999999.0,58257,
+2025,1,College of Engineering Vadakara,Civil Engineering,43989.0,50286.0,47147.0,999999.0,999999.0,47957.0,49105.0,47865.0,999999.0,999999.0,57042.0,65266.0,66078,FW:21961
+2025,1,Al-Azhar College of Engineering and Technology Idukki,Civil Engineering,64747.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Al-Ameen Engineering College, Palakkad ",Civil Engineering,65529.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,Albertian Institute of Science and Technology Kochi,Civil Engineering,66413.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," ""Amal Jyothi College of Engineering Kottayam""",Civil Engineering,44159.0,61237.0,47830.0,999999.0,999999.0,44328.0,63100.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:35122
+2025,1, Rajadhani Institute of Science and Technology Palakkad,Civil Engineering,62486.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Adi Shankara Institute of Engineering and 
+Technology Ernakulam",Civil Engineering,51122.0,59188.0,59562.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Ahalia School of Engineering and 
+Technology Palakkad",Civil Engineering,67429.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:57855
+2025,1,Bishop Jerome Institute Kollam,Civil Engineering,49351.0,55603.0,58049.0,57259.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:40633
+2025,1,Baselios Mathews II College of Engineering Kollam,Civil Engineering,65471.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:35871
+2025,1,Christ College of Engineering Thrissur,Civil Engineering,34798.0,39827.0,39379.0,999999.0,54679.0,55764.0,41302.0,62626.0,999999.0,999999.0,58967.0,999999.0,-,FW:24132
+2025,1," ""College of Engineering and Technology Payyanur",Civil Engineering,60549.0,999999.0,62508.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Carmel College of Engineering and 
+Technology Alappuzha",Civil Engineering,63706.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:48173
+2025,1,M. Dasan Institute of Technology Kozhikode,Civil Engineering,67104.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1, Eranad Knowledge City Technical Campus Malappuram,Civil Engineering,66640.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Federal Institute of Science and 
+Technology Ernakulam",Civil Engineering,32506.0,38612.0,37091.0,44192.0,57922.0,35121.0,34981.0,48591.0,999999.0,43860.0,65207.0,999999.0,52155,FW:25098
+2025,1, Thrissur,Civil Engineering,65443.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,Holy Grace Academy of Engineering Thrissur,Civil Engineering,57053.0,999999.0,64021.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:33241
+2025,1,I E S College of Engineering Thrissur,Civil Engineering,66198.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:46403
+2025,1," Indira Gandhi Institute of Engineering and 
+Technology Ernakulam",Civil Engineering,62608.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Jai Bharath College of Management and 
+Engineering Technology Ernakulam",Civil Engineering,65886.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,Jyothi Engineering College Thrissur ,Civil Engineering,46744.0,57555.0,60143.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,66675.0,999999.0,-,FW:38736
+2025,1,John Cox Memorial C S I Institute of Technology Thiruvananthapuram,Civil Engineering,67130.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Kottayam Institute of Technology and 
+Science Kottayam",Civil Engineering,49434.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,KMCT College of Engineering Kozhikode,Civil Engineering,53768.0,56667.0,57834.0,999999.0,999999.0,999999.0,65785.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,K M E A Engineering College Cochin,Civil Engineering,64897.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:56541
+2025,1, KMCT College of Engineering for Women Kozhikode,Civil Engineering,66734.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Lourdes Matha College of Science and 
+Technology Thiruvananthapuram",Civil Engineering,54304.0,63759.0,60597.0,66650.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Mar Baselios Christian College of 
+Engineering and Technology Idukki",Civil Engineering,62311.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,64605.0,999999.0,-,
+2025,1,"Mar Baselios Institute of Technology and 
+Science Ernakulam",Civil Engineering,39102.0,56767.0,40450.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Mar Baselios College of Engineering and 
+Technology Thiruvananthapuram",Civil Engineering,38008.0,51679.0,52643.0,43893.0,999999.0,39110.0,39859.0,42870.0,40227.0,999999.0,67377.0,58583.0,-,FW:30960
+2025,1,Musaliar College Of Engineering Thiruvananthapuram,Civil Engineering,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:66975
+2025,1,"Marian Engineering College
+Thiruvananthapuram",Civil Engineering,49558.0,56568.0,56079.0,51291.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Musaliar College of Engineering and 
+Technology Pathanamthitta",Civil Engineering,63833.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Mohandas College of Engineering and 
+Technology Thiruvananthapuram",Civil Engineering,63039.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,M E A Engineering College Vengoor ,Civil Engineering,38765.0,999999.0,40689.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:28321
+2025,1," MES College of Engineering and 
+Technology Ernakulam",Civil Engineering,64748.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"MES Institute of Technology and 
+Management Kollam",Civil Engineering,60684.0,66988.0,62755.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:37955
+2025,1,M E S College of Engineering Kuttippuram,Civil Engineering,34711.0,49555.0,36793.0,999999.0,999999.0,56064.0,62050.0,999999.0,999999.0,999999.0,64408.0,999999.0,-,FW:26788
+2025,1,Mets School of Engineering Thrissur,Civil Engineering,51917.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,Saintgits College of Engineering Kottayam,Civil Engineering,41869.0,51736.0,55536.0,60155.0,999999.0,999999.0,44737.0,57308.0,999999.0,999999.0,63391.0,999999.0,-,FW:32653
+2025,1,ACE College Of Engineering,Civil Engineering,62483.0,999999.0,66127.0,66174.0,999999.0,999999.0,66915.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1, Muslim Association College of Engineering Thiruvananthapuram,Civil Engineering,67102.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Muthoot Institute of Technology and 
+Science Ernakulam",Civil Engineering,27192.0,31207.0,28500.0,45784.0,53628.0,999999.0,29954.0,999999.0,999999.0,55123.0,64587.0,999999.0,44728,FW:24211
+2025,1,"Mount Zion College of Engineering
+Pathanamthittaok",Civil Engineering,51742.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Nirmala College of Engineering 
+Technology and Management Thirissur",Civil Engineering,63879.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Royal College of Engineering and 
+Technology Thrissur",Civil Engineering,65011.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Rajagiri School of Engineering and 
+Technology Ernakulam",Civil Engineering,21260.0,21930.0,24903.0,33773.0,999999.0,999999.0,23974.0,999999.0,999999.0,999999.0,58142.0,63399.0,-,FW:18008
+2025,1," Rajadhani Institute of Engineering and 
+Technology Thiruvananthapura",Civil Engineering,47928.0,49452.0,48286.0,63291.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:47643
+2025,1,"Sree Buddha College of Engineering
+Alappuzha",Civil Engineering,62798.0,999999.0,66040.0,999999.0,999999.0,999999.0,66177.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  SCMS School of Engineering and 
+Technology Ernakulam",Civil Engineering,41162.0,51843.0,43285.0,999999.0,999999.0,999999.0,61652.0,999999.0,999999.0,999999.0,62128.0,999999.0,-,
+2025,1," Sahrdaya College of Engineering and 
+Technology Thrissur",Civil Engineering,41119.0,51137.0,46538.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:20628
+2025,1,"Sarabhai Institute of Science and 
+Technology Thiruvananthapuram",Civil Engineering,65198.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," St Josephs College of Engineering and 
+Technology Palai",Civil Engineering,40803.0,999999.0,45517.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Sree Narayana Guru College of 
+Engineering and Technology Kannur",Civil Engineering,58634.0,63198.0,60721.0,999999.0,999999.0,60256.0,59933.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Sree Narayana Gurukulam College of 
+Engineering Ernakulam",Civil Engineering,65972.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  SNM Institute of Management and 
+Technology Ernakulam",Civil Engineering,56498.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Sreepathy Institute of Management and 
+Technology Palakkad",Civil Engineering,57171.0,999999.0,999999.0,999999.0,999999.0,999999.0,58535.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  St Thomas Colllege of Engineering and 
+Technology Alappuzha",Civil Engineering,66929.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  St. Thomas Institute For Science and 
+Technology Thiruvananthapuram",Civil Engineering,67256.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," St.Thomas College of Engineering and 
+Technology Kannur",Civil Engineering,60104.0,60901.0,61585.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:49063
+2025,1,TOMS College of Engineering Kottayam ,Civil Engineering,65141.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,Trinity College of Engineering Thiruvananthapuram ,Civil Engineering,65402.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,67115.0,999999.0,999999.0,999999.0,999999.0,-,FW:32713
+2025,1,Thejus Engineering College Thrissur,Civil Engineering,55844.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,T K M Institute of Technology Kollam,Civil Engineering,33603.0,39904.0,34765.0,999999.0,47700.0,999999.0,999999.0,999999.0,999999.0,999999.0,56664.0,999999.0,-,FW:20008
+2025,1,Toc H Institute of Science and Technology Ernakulam,Civil Engineering,61153.0,999999.0,62335.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:18145
+2025,1," UKF College of Engineering and 
+Technology Kollam",Civil Engineering,60572.0,66128.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,63950.0,-,FW:30036
+2025,1,Universal Engineering College Thrissur,Civil Engineering,62522.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:49420
+2025,1, Vidya Academy of Science and Technology Thiruvananthapuram,Civil Engineering,57520.0,63964.0,57718.0,999999.0,999999.0,999999.0,60347.0,999999.0,999999.0,999999.0,67237.0,66517.0,62476,FW:24511
+2025,1," Vidya Academy of Science and 
+Technology Thrissur",Civil Engineering,50068.0,55116.0,55555.0,999999.0,57750.0,63002.0,50146.0,999999.0,999999.0,999999.0,66867.0,999999.0,60234, FW:25427
+2025,1,VIT VISAT Engineering College Ernakulam,Civil Engineering,61306.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Viswajyothi College of Engineering and 
+Technology Ernakulam",Civil Engineering,51148.0,999999.0,65547.0,999999.0,999999.0,999999.0,58010.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Valia Koonambaikulathamma College of 
+Engineering and Technology Parippally",Civil Engineering,65034.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,"Mahaguru Institute of Technology
+Mavelikkara Alappuzha",Civil Engineering,61427.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,Veda Vyasa Institute of Technology Malappuram,Civil Engineering,59507.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:64433
+2025,1,"Younus College of Engineering and 
+Technology Kollam",Civil EngineerinG,60679.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,65521.0,999999.0,-,
+2025,1,"Government Engineering College
+Kozhikkode",Chemical Engineering,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,T K M College of Engineering Kollam,Chemical Engineering,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,Amal Jyothi College of Engineering,Chemical Engineering,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,Saintgits College of Engineering Kottayam,Chemical Engineering,25793.0,33216.0,29792.0,46159.0,999999.0,999999.0,26787.0,999999.0,999999.0,999999.0,65072.0,999999.0,-,
+2025,1,"Mangalam College of Engineering 
+Kottayam",Chemical Engineering,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,TOMS College of Engineering Kottayam,Chemical Engineering,54726.0,67223.0,62800.0,63676.0,57693.0,999999.0,54929.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Mar Athanasius College of Engineering
+Kothamangalam",Computer Science & Engineering (Data Science),4569.0,5721.0,5244.0,8683.0,15047.0,5366.0,5429.0,16292.0,24971.0,14132.0,39416.0,62398.0,-,
+2025,1,College of Engineering Adoor,Computer Science & Engineering (Data Science),21161.0,23815.0,23887.0,39459.0,49236.0,23171.0,24473.0,999999.0,999999.0,999999.0,62715.0,999999.0,27573,
+2025,1," Adi Shankara Institute of Engineering and 
+Technology Ernakulam",Computer Science & Engineering (Data Science),21512.0,21989.0,22755.0,32785.0,999999.0,999999.0,21847.0,999999.0,999999.0,44097.0,999999.0,999999.0,28083,
+2025,1,Bishop Jerome Institute Kollam,Computer Science & Engineering (Data Science),47549.0,62982.0,50437.0,57302.0,999999.0,999999.0,52006.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Christ College of Engineering, Thrissu",Computer Science & Engineering (Data Science),999999.0,18101.0,21653.0,21998.0,22709.0,999999.0,999999.0,19379.0,999999.0,26188.0,999999.0,65735.0,-,-
+2025,1,"College of Engineering and Technology
+Payyanur",Computer Science & Engineering (Data Science),48561.0,58084.0,51000.0,999999.0,61995.0,51456.0,49494.0,999999.0,999999.0,999999.0,999999.0,999999.0,50780,
+2025,1,"ICCS College of Engineering and 
+Management Thrissur",Computer Science & Engineering (Data Science),66195.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,I E S College of Engineering Thrissur,Computer Science & Engineering (Data Science),58559.0,59126.0,59408.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Jawaharlal College of Engineering and 
+Technology Palakkad",Computer Science & Engineering (Data Science),36957.0,40907.0,46833.0,999999.0,999999.0,47600.0,48917.0,999999.0,999999.0,999999.0,999999.0,999999.0,58903,
+2025,1,"  Mar Baselios Institute of Technology and 
+Science Ernakulam",Computer Science & Engineering (Data Science),40895.0,42176.0,41718.0,42448.0,62361.0,49570.0,49899.0,999999.0,999999.0,999999.0,61951.0,999999.0,-,
+2024,1,"SCMS School of Engineering and 
+Technology Ernakulam",Computer Science & Engineering (Data Science),21217.0,2278.0,23160.0,31217.0,43589.0,34462.0,26685.0,999999.0,999999.0,999999.0,60546.0,999999.0,34065,FW:20581
+2025,1,"Sree Narayana Institute of Technology
+Adoor",Computer Science & Engineering (Data Science),55876.0,56240.0,65753.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,62981,
+2025,1,"St. Thomas Institute For Science and 
+Technology Thiruvananthapuram",Computer Science & Engineering (Data Science),52085.0,52101.0,56234.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,65713.0,999999.0,-,FW:36844
+2025,1,"St.Thomas College of Engineering and 
+Technology Kannur",Computer Science & Engineering (Data Science),49206.0,50798.0,56147.0,999999.0,999999.0,999999.0,50124.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:43713
+2025,1,"UKF College of Engineering and 
+Technology Kollam",Computer Science & Engineering (Data Science),58083.0,60951.0,65202.0,999999.0,999999.0,999999.0,59954.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,VISAT Engineering College Ernakulam,Computer Science & Engineering (Data Science),53610.0,65453.0,58065.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Mahaguru Institute of Technology, 
+Mavelikkara Alappuzha",Computer Science & Engineering (Data Science),66644.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,Government Engineering College Idukki,Computer Science & Engineering,999999.0,11219.0,6633.0,29541.0,23021.0,12047.0,14241.0,24234.0,26829.0,34431.0,31854.0,50438.0,18851,
+2025,1," Government Rajiv Gandhi Institute of 
+Technology Kottayam",Computer Science & Engineering,3100.0,3710.0,3771.0,4083.0,10654.0,4665.0,3533.0,6855.0,16566.0,10499.0,21157.0,53880.0,5809,
+2025,1,"Mar Athanasius College of Engineering
+Kothamangalam",Computer Science & Engineering,2149.0,2349.0,2515.0,3362.0,7067.0,4001.0,2327.0,5485.0,7537.0,999999.0,15188.0,63785.0,-,
+2025,1, N S S College of Engineering Palakkad,Computer Science & Engineering,3545.0,4682.0,4659.0,5464.0,12516.0,5821.0,4461.0,12124.0,10242.0,19760.0,22576.0,64387.0,6553,
+2025,1," Government Engineering College, Palakkad",Computer Science & Engineering,3115.0,6345.0,5390.0,8831.0,12550.0,5871.0,6248.0,999999.0,16596.0,26915.0,23842.0,48001.0,7683,
+2025,1, Government Engineering College Thrissur,Computer Science & Engineering,670.0,1109.0,907.0,2064.0,3970.0,1161.0,681.0,2756.0,4571.0,2603.0,9073.0,15092.0,1991,
+2025,1,T K M College of Engineering Kollam,Computer Science & Engineering,1487.0,2067.0,1766.0,2438.0,5453.0,2156.0,1745.0,4327.0,4754.0,8803.0,12416.0,65466.0,-,
+2025,1," ""College of Engineering Thiruvananthapuram""",Computer Science & Engineering,343.0,804.0,686.0,968.0,3882.0,860.0,662.0,1927.0,1288.0,1479.0,6410.0,14647.0,1629,
+2025,1, Government Engineering College Wayanad,Computer Science & Engineering,999999.0,11851.0,5734.0,28086.0,32361.0,12208.0,13287.0,18364.0,999999.0,41195.0,35717.0,56708.0,18599,
+2025,1,College of Engineering Adoor,Computer Science & Engineering,15634.0,17977.0,17994.0,32153.0,30174.0,20315.0,20350.0,30790.0,44758.0,999999.0,57296.0,999999.0,22918,
+2025,1,College of Engineering Attingal,Computer Science & Engineering,23904.0,26923.0,25081.0,43733.0,50746.0,30715.0,28565.0,27658.0,39219.0,51058.0,57293.0,999999.0,36610,
+2025,1,College of Engineering Cherthala,Computer Science & Engineering,17646.0,19712.0,18931.0,21195.0,21536.0,22380.0,21797.0,51236.0,999999.0,37313.0,37354.0,999999.0,25191,
+2025,1," "" College of Engineering Kottarakkara Kollam""",Computer Science & Engineering,34560.0,39268.0,40694.0,50122.0,63621.0,40502.0,36058.0,40869.0,45385.0,999999.0,66472.0,999999.0,49043,
+2025,1,College of Engineering Chengannoor,Computer Science & Engineering,8240.0,9835.0,9626.0,17551.0,17319.0,9756.0,11191.0,16028.0,23121.0,20661.0,38625.0,62164.0,14005,
+2025,1," College of Engineering Kidangoor
+KOTTAYAM",Computer Science & Engineering,20001.0,24800.0,22533.0,28066.0,43696.0,21814.0,26373.0,30512.0,40654.0,999999.0,55933.0,67088.0,23488,
+2025,1, LBS College of Engineering Kasaragod,Computer Science & Engineering,16892.0,19797.0,18016.0,59870.0,36728.0,28456.0,17972.0,34338.0,21073.0,63196.0,62823.0,61559.0,29409,
+2025,1, Model Engineering College Ernakulam,Computer Science & Engineering,1217.0,2218.0,1914.0,2506.0,4806.0,2443.0,1791.0,4781.0,6336.0,5314.0,15739.0,33093.0,2839,
+2025,1,College of Engineering Munnar,Computer Science & Engineering,19334.0,22210.0,20162.0,33506.0,54708.0,30359.0,23181.0,999999.0,999999.0,999999.0,51991.0,999999.0,26639,
+2025,1," ""College of Engineering Pathanapuram Kollam""",Computer Science & Engineering,30233.0,32059.0,31515.0,35434.0,58901.0,36654.0,32643.0,999999.0,61502.0,999999.0,59202.0,999999.0,41695,
+2025,1, College of Engineering Poonjar Kottayam,Computer Science & Engineering,32875.0,36199.0,34875.0,45460.0,60911.0,35558.0,42548.0,39406.0,999999.0,999999.0,65973.0,999999.0,46855,
+2025,1,College of Engineering Perumon Kollam,Computer Science & Engineering,16119.0,18531.0,17907.0,23824.0,23545.0,19363.0,23889.0,27159.0,46374.0,42009.0,55550.0,63282.0,22543,
+2025,1,College of Engineering Trikaripur,Computer Science & Engineering,22020.0,24876.0,23123.0,62487.0,36282.0,32744.0,22299.0,46490.0,41991.0,999999.0,66633.0,999999.0,35533,
+2025,1, College of Engineering Thalassery Kannur,Computer Science & Engineering,13859.0,16148.0,15290.0,33138.0,35337.0,20314.0,15261.0,40811.0,32316.0,999999.0,50811.0,51051.0,28693,
+2025,1," University College of 
+Engineering Thodupuzha",Computer Science & Engineering,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,University College of Engineering  Thiruvananthapuram,Computer Science & Engineering,17132.0,21225.0,19802.0,23926.0,61258.0,23526.0,21490.0,22010.0,31705.0,66016.0,48546.0,999999.0,30875,"FW:12694, MG:26844"
+2025,1,College of Engineering Vadakara,Computer Science & Engineering,17369.0,20682.0,18227.0,39251.0,38737.0,20247.0,19458.0,999999.0,999999.0,999999.0,51183.0,999999.0,29227, FW:11805 MG:26782
+2025,1,"Al-Ameen Engineering College, Palakkad",Computer Science & Engineering,51651.0,57566.0,55835.0,999999.0,999999.0,999999.0,57582.0,999999.0,999999.0,999999.0,62915.0,999999.0,-,FW:35640
+2025,1,AWH Engineering College Kozhikkode,Computer Science & Engineering,36991.0,44241.0,38281.0,999999.0,52007.0,47281.0,47847.0,999999.0,50347.0,999999.0,40579.0,999999.0,-, FW:20319
+2025,1,"Bishop Jerome Institute, Kollam",Computer Science & Engineering,34819.0,39804.0,37286.0,36360.0,999999.0,999999.0,37509.0,999999.0,999999.0,999999.0,64545.0,999999.0,-, FW:22033
+2025,1, Christ College of Engineering Thrissur,Computer Science & Engineering,13560.0,14835.0,16648.0,25007.0,20015.0,18380.0,14662.0,38637.0,16683.0,43965.0,59951.0,999999.0,-,FW:11335
+2025,1,Mentor Academy for Design Entrepreneurship Innovation and Technology  Ettapilly Ernakulam,Computer Science & Engineering,53223.0,63587.0,66045.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," "" M. Dasan Institute of Technology Kozhikode""",Computer Science & Engineering,42978.0,51331.0,45293.0,999999.0,59560.0,48019.0,54759.0,999999.0,999999.0,999999.0,999999.0,999999.0,49045,
+2025,1,  ICCS College of Engineering and Management Thrissur,Computer Science & Engineering,61203.0,999999.0,63033.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Eranad Knowledge City Technical 
+Campus Malappuram",Computer Science & Engineering,49001.0,64374.0,50805.0,999999.0,999999.0,55905.0,62784.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Federal Institute of Science and 
+Technology Ernakulam",Computer Science & Engineering,8033.0,8897.0,9219.0,10745.0,16715.0,12112.0,10025.0,35691.0,9462.0,21753.0,46511.0,999999.0,16425,
+2025,1,"Gregorian Institute of 
+Technology Kanjirampara Kottayam",Computer Science & Engineering,66180.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,67331.0,999999.0,-,
+2025,1," ""Holy Grace Academy of Engineering Thrissur""",Computer Science & Engineering,42914.0,51301.0,57772.0,54158.0,64682.0,51433.0,62437.0,999999.0,999999.0,999999.0,999999.0,999999.0,63690,
+2025,1,  Ilahia College of Engineering and Technology Ernakulam,Computer Science & Engineering,40041.0,47254.0,42542.0,54706.0,64575.0,40771.0,41725.0,999999.0,999999.0,999999.0,61274.0,999999.0,-,
+2025,1, I E S College of Engineering Thrissur,Computer Science & Engineering,42889.0,45027.0,46942.0,999999.0,61468.0,48432.0,50973.0,999999.0,999999.0,999999.0,61112.0,999999.0,-,
+2025,1,"Indira Gandhi Institute of Engineering and 
+Technology Ernakulam",Computer Science & Engineering,49985.0,51538.0,53832.0,62951.0,999999.0,51595.0,60593.0,52305.0,999999.0,999999.0,67069.0,999999.0,-,
+2025,1,"Jai Bharath College of Management and 
+Engineering Technology Ernakulam",Computer Science & Engineering,58921.0,62909.0,62988.0,61185.0,61865.0,999999.0,999999.0,999999.0,999999.0,999999.0,63051.0,999999.0,-,
+2025,1,  Jawaharlal College of Engineering and Technology Palakkad,Computer Science & Engineering,32494.0,34366.0,36421.0,61909.0,999999.0,48946.0,37199.0,999999.0,999999.0,999999.0,67080.0,999999.0,41735,
+2025,1, Jyothi Engineering College Thrissur,Computer Science & Engineering,22575.0,32212.0,25210.0,38659.0,42902.0,28824.0,26825.0,999999.0,61896.0,999999.0,67172.0,999999.0,-,
+2025,1,"  John Cox Memorial C S I Institute of 
+Technology Thiruvananthapuram",Computer Science & Engineering,52066.0,57836.0,56958.0,58093.0,999999.0,999999.0,58178.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Kottayam Institute of Technology and 
+Science Kottayam",Computer Science & Engineering,58603.0,65832.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1, KMCT College of Engineering Kozhikode,Computer Science & Engineering,26644.0,29938.0,27497.0,999999.0,999999.0,34326.0,34219.0,999999.0,999999.0,999999.0,63504.0,999999.0,-,
+2025,1," "" K M E A Engineering College Cochin""",Computer Science & Engineering,37965.0,49914.0,38261.0,53665.0,48295.0,42027.0,42676.0,999999.0,999999.0,60612.0,64805.0,999999.0,-,
+2025,1," KMCT Institute of Technology and 
+Management Kuttipuram Malappuram",Computer Science & Engineering,47431.0,58740.0,48802.0,999999.0,999999.0,64171.0,63206.0,999999.0,999999.0,999999.0,47617.0,999999.0,-,
+2025,1," KMCT Institute of Emerging Technology 
+and Management Mukkam Kozhikode",Computer Science & Engineering,41408.0,53629.0,42997.0,63922.0,53917.0,52736.0,59451.0,999999.0,999999.0,999999.0,57022.0,999999.0,46150,
+2025,1,"KMCT College of Engineering for Women 
+Kozhikode",Computer Science & Engineering,39047.0,52534.0,40235.0,48304.0,999999.0,999999.0,45515.0,999999.0,999999.0,999999.0,999999.0,999999.0,53509,FW:17272
+2025,1," KVM College of Engineering and 
+Information Technology Alappuzha",Computer Science & Engineering,60756.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Lourdes Matha College of Science and 
+Technology Thiruvananthapuram",Computer Science & Engineering,46474.0,60631.0,57687.0,49919.0,999999.0,62685.0,56048.0,56404.0,999999.0,999999.0,66657.0,64490.0,-,FW:31412
+2025,1," Mar Baselios Christian College of 
+Engineering and Technology Idukki",Computer Science & Engineering,42524.0,53346.0,59553.0,61139.0,999999.0,50509.0,50382.0,49327.0,999999.0,999999.0,999999.0,999999.0,-,FW:26329
+2025,1,"Mar Baselios Institute of Technology and 
+Science Ernakulam",Computer Science & Engineering,31663.0,38285.0,35976.0,41283.0,40792.0,39281.0,32081.0,52493.0,999999.0,38569.0,64753.0,999999.0,-,FW:25864
+2025,1,"  Mar Baselios College of Engineering and 
+Technology Thiruvananthapuram",Computer Science & Engineering,11061.0,14785.0,15088.0,17398.0,26378.0,12544.0,12599.0,18552.0,999999.0,44933.0,50763.0,999999.0,-,FW:11821
+2025,1,"Musaliar College Of Engineering
+Thiruvananthapuram",Computer Science & Engineering,63454.0,999999.0,66148.0,64944.0,999999.0,66483.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:52240
+2025,1," ""Marian Engineering College Thiruvananthapuram""",Computer Science & Engineering,26297.0,31137.0,31051.0,28232.0,999999.0,27365.0,27886.0,29050.0,42039.0,999999.0,64684.0,999999.0,-,"FW:20501, RP:41046"
+2025,1," Musaliar College of Engineering and 
+Technology Pathanamthitta",Computer Science & Engineering,55884.0,65644.0,59434.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,62944.0,999999.0,-,FW:42721
+2025,1,"  Mohandas College of Engineering and 
+Technology Thiruvananthapuram",Computer Science & Engineering,51705.0,59177.0,56592.0,60237.0,66301.0,999999.0,52708.0,999999.0,999999.0,999999.0,999999.0,999999.0,56535,FW:37065
+2025,1," M E A Engineering College, Vengoor",Computer Science & Engineering,24647.0,39712.0,24938.0,999999.0,999999.0,43498.0,34167.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:17412
+2025,1,"  Malabar College of Engineering and 
+Technology Thrissur",Computer Science & Engineering,57783.0,61132.0,59493.0,999999.0,60412.0,999999.0,59555.0,999999.0,999999.0,999999.0,999999.0,999999.0,58686,FW:44352
+2025,1," MES College of Engineering and 
+Technology, Ernakulam",Computer Science & Engineering,38494.0,51588.0,42911.0,999999.0,55517.0,41376.0,44762.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,"FW:26374, XS:55970"
+2025,1,"  MES Institute of Technology and 
+Management, Kollam",Computer Science & Engineering,51127.0,58713.0,52058.0,59440.0,999999.0,59052.0,51582.0,999999.0,999999.0,999999.0,999999.0,999999.0,66038,FW:30806
+2025,1,M E S College of Engineering Kuttippuram,Computer Science & Engineering,18222.0,22951.0,18862.0,65412.0,40891.0,32348.0,29332.0,999999.0,60579.0,63700.0,67356.0,999999.0,-,FW:13259
+2025,1,Mets School of Engineering Thrissur M G College of Engineering,Computer Science & Engineering,59272.0,63793.0,66848.0,999999.0,66526.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:30482
+2025,1," MGM College of Engineering & 
+Technology Ernakulam",Computer Science & Engineering,60599.0,61419.0,66439.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,60742.0,999999.0,-,
+2025,1,Saintgits College of Engineering Kottayam ,Computer Science & Engineering,11979.0,13310.0,13671.0,16552.0,19559.0,17559.0,15083.0,23575.0,49031.0,42355.0,60339.0,999999.0,-,FW:9646
+2025,1,Malabar Institute of Technology Kannur,Computer Science & Engineering,48396.0,53433.0,51120.0,999999.0,999999.0,50950.0,49966.0,999999.0,999999.0,999999.0,61259.0,999999.0,-,
+2025,1," Muslim Association College of 
+Engineering Thiruvananthapuram",Computer Science & Engineering,66844.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:57238
+2025,1," Muthoot Institute of Technology and 
+Science Ernakulam",Computer Science & Engineering,5775.0,7649.0,8421.0,8991.0,14039.0,6065.0,7701.0,36883.0,20825.0,18608.0,26535.0,22899.0,10392,FW:6682
+2025,1,"  Nehru College of Engineering and 
+Research Centre Thrissur",Computer Science & Engineering,34847.0,38387.0,37383.0,64192.0,44660.0,38959.0,36340.0,62642.0,43012.0,999999.0,64388.0,999999.0,57876,FW:24085
+2025,1," Nirmala College of Engineering 
+Technology and Management Thirissur",Computer Science & Engineering,44249.0,52773.0,60815.0,999999.0,45394.0,57976.0,64645.0,46248.0,999999.0,999999.0,63997.0,999999.0,-,FW:37013
+2025,1,"  P A Aziz College of Engineering and 
+Technology Thiruvananthapuram",Computer Science & Engineering,63714.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:57731
+2025,1," Royal College of Engineering and 
+Technology Thrissur",Computer Science & Engineering,50872.0,58241.0,51790.0,999999.0,65405.0,51286.0,59223.0,999999.0,999999.0,999999.0,65843.0,999999.0,-,FW:33176
+2025,1," Rajagiri School of Engineering and 
+Technology Ernakulam",Computer Science & Engineering,4254.0,5883.0,6532.0,5259.0,12238.0,4588.0,6832.0,13831.0,14681.0,6325.0,39264.0,45521.0,-,FW:4568
+2025,1,"Rajadhani Institute of Engineering and 
+Technology Thiruvananthapuram",Computer Science & Engineering,33012.0,39133.0,41330.0,50984.0,65153.0,43255.0,48762.0,52689.0,999999.0,999999.0,999999.0,999999.0,49724,FW:20436
+2025,1,"SCMS School of Engineering and 
+Technology Ernakulam",Computer Science & Engineering,17377.0,20358.0,20195.0,24337.0,32100.0,22607.0,20984.0,45231.0,29169.0,20403.0,65322.0,999999.0,31767,FW:14395
+2025,1," Sahrdaya College of Engineering and 
+Technology Thrissur",Computer Science & Engineering,25287.0,32052.0,26907.0,43082.0,37889.0,34888.0,31736.0,999999.0,42113.0,61730.0,63103.0,999999.0,-,FW:18964
+2025,1," Sarabhai Institute of Science and 
+Technology Thiruvananthapuram",Computer Science & Engineering,57632.0,64752.0,63861.0,61125.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,67359.0,999999.0,-,
+2025,1,"  St Josephs College of Engineering and 
+Technology Palai",Computer Science & Engineering,18533.0,22133.0,23374.0,29557.0,40955.0,20016.0,22029.0,18763.0,44428.0,999999.0,64263.0,999999.0,-,FW:17999
+2025,1,"  Sree Narayana Guru College of 
+Engineering and Technology Kannur",Computer Science & Engineering,39790.0,43858.0,43887.0,62038.0,53990.0,46602.0,41494.0,999999.0,40064.0,999999.0,64557.0,999999.0,61439,FW:31827
+2025,1,"Sree Narayana Gurukulam College of 
+Engineering Ernakulam",Computer Science & Engineering,37306.0,41701.0,42023.0,46906.0,59693.0,38903.0,40623.0,49856.0,999999.0,999999.0,67243.0,999999.0,61603,FW:27282
+2025,1," SNM Institute of Management and 
+Technology Ernakulam",Computer Science & Engineering,50193.0,52764.0,61407.0,52895.0,54065.0,51027.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:32638
+2025,1,"  Sreepathy Institute of Management and 
+Technology Palakkad",Computer Science & Engineering,49368.0,63825.0,58224.0,999999.0,999999.0,63654.0,50698.0,999999.0,999999.0,999999.0,66870.0,999999.0,65252,FW:32180
+2025,1,"St Thomas Colllege of Engineering and 
+Technology Alappuzha",Computer Science & Engineering,51830.0,58530.0,67450.0,999999.0,999999.0,58259.0,65989.0,999999.0,999999.0,999999.0,65053.0,999999.0,-,FW:34945
+2025,1," St. Thomas Institute For Science and 
+Technology Thiruvananthapuram",Computer Science & Engineering,49626.0,59539.0,56225.0,52604.0,999999.0,52523.0,51157.0,52531.0,999999.0,999999.0,66759.0,999999.0,-,FW:31314
+2025,1," St.Thomas College of Engineering and 
+Technology Kannur",Computer Science & Engineering,37265.0,43421.0,39453.0,999999.0,999999.0,52968.0,38536.0,999999.0,999999.0,999999.0,999999.0,999999.0,65494,FW:24859
+2025,1,"TOMS College of Engineering,Kottayam",Computer Science & Engineering,62214.0,66496.0,999999.0,999999.0,999999.0,62961.0,67107.0,999999.0,999999.0,999999.0,66206.0,999999.0,-,FW:37029
+2025,1,"Travancore Engineering College, Kollam",Computer Science & Engineering,66325.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Thejus Engineering College, Thrissur",Computer Science & Engineering,44537.0,50512.0,50116.0,999999.0,47991.0,49238.0,52691.0,64337.0,999999.0,999999.0,64434.0,999999.0,53344,FW:34030
+2025,1,"T K M Institute of Technology, Kollam",Computer Science & Engineering,24300.0,26595.0,25963.0,49004.0,38515.0,46536.0,29333.0,999999.0,52150.0,56137.0,66428.0,999999.0,-,FW:16838
+2025,1," UKF College of Engineering and 
+Technology Kollam",Computer Science & Engineering,50066.0,64708.0,51658.0,66028.0,999999.0,51553.0,57538.0,999999.0,999999.0,999999.0,67185.0,999999.0,62460,FW:29746
+2025,1,Universal Engineering College Thrissur,Computer Science & Engineering,50946.0,57711.0,52757.0,57065.0,58511.0,57603.0,65499.0,999999.0,999999.0,999999.0,63620.0,999999.0,63885,FW:32440
+2025,1," Vidya Academy of Science and Technology, Thiruvananthapuram",Computer Science & Engineering,48983.0,60475.0,53525.0,999999.0,999999.0,52549.0,60169.0,66733.0,999999.0,999999.0,65431.0,999999.0,59867,FW:26797
+2025,1,"Vidya Academy of Science and 
+Technology Thrissur",Computer Science & Engineering,26682.0,32355.0,28950.0,999999.0,40830.0,29436.0,33168.0,999999.0,50381.0,999999.0,66919.0,999999.0,42386 ,FW:17099
+2025,1,VISAT Engineering College Ernakulam,Computer Science & Engineering,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,"Viswajyothi College of Engineering and 
+Technology Ernakulam",Computer Science & Engineering,20451.0,25385.0,21817.0,30534.0,24924.0,20895.0,23486.0,33157.0,54115.0,999999.0,62851.0,999999.0,-, FW:14838
+2025,1," Valia Koonambaikulathamma College of 
+Engineering and Technology Parippally",Computer Science & Engineering,54224.0,60886.0,56132.0,999999.0,999999.0,55442.0,56903.0,999999.0,999999.0,999999.0,62623.0,999999.0,65032,FW:40499
+2025,1,Vimal Jyothi Engineering College Kannur,Computer Science & Engineering,30109.0,34939.0,36291.0,999999.0,999999.0,43558.0,32666.0,57734.0,45880.0,999999.0,64203.0,999999.0,-,FW:20710
+2025,1,"Mahaguru Institute of Technology, 
+Mavelikkara Alappuzha",Computer Science & Engineering,66157.0,999999.0,66869.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,66838.0,999999.0,-,FW:48234
+2025,1," Veda Vyasa Institute of Technology 
+Malappuram",Computer Science & Engineering,53644.0,57943.0,58795.0,999999.0,999999.0,999999.0,55130.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Younus College of Engineering and 
+Technology Kollam",Computer Science & Engineering,49714.0,62523.0,50482.0,59218.0,58474.0,49905.0,65744.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:29835
+2025,1,T K M College of Engineering Kollam,Computer Science & Engineering (Artificial Intelligence),2205.0,2632.0,2318.0,4734.0,10726.0,3614.0,2276.0,999999.0,999999.0,999999.0,18663.0,52634.0,-,FW:1144
+2025,1,"Adi Shankara Institute of Engineering and Technology, Ernakulam",Computer Science & Engineering (Artificial Intelligence),999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,Bishop Jerome Institute Kollam,Computer Science & Engineering (Artificial Intelligence),35187.0,55852.0,40112.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,62254.0,999999.0,-,FW:32542
+2025,1," Lourdes Matha College of Science and 
+Technology, Thiruvananthapuram",Computer Science & Engineering (Artificial Intelligence),999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,"Mar Baselios Christian College of 
+Engineering and Technology,Idukki",Computer Science & Engineering (Artificial Intelligence),47559.0,56438.0,53280.0,64330.0,999999.0,999999.0,56661.0,999999.0,999999.0,999999.0,66382.0,999999.0,-,FW:32919
+2025,1," Mar Baselios College of Engineering and 
+Technology Thiruvananthapuram",Computer Science & Engineering (Artificial Intelligence),999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,Malabar Institute of Technology Kannur,Computer Science & Engineering (Artificial Intelligence),54937.0,63244.0,60265.0,999999.0,999999.0,999999.0,57657.0,999999.0,999999.0,999999.0,67295.0,999999.0,-,
+2025,1,"Muthoot Institute of Technology and 
+Science,Ernakulam",Computer Science & Engineering (Artificial Intelligence),8521.0,10000.0,9335.0,14208.0,999999.0,16105.0,9084.0,999999.0,999999.0,999999.0,57228.0,999999.0,18584,FW:8673
+2025,1,"Providence College of Engineering, 
+Chengannur",Computer Science & Engineering (Artificial Intelligence),46520.0,64432.0,60422.0,999999.0,999999.0,53301.0,63914.0,999999.0,999999.0,999999.0,53698.0,999999.0,53481,FW:22488
+2025,1,"SCMS School of Engineering and 
+Technology Ernakulam",Computer Science & Engineering (Artificial Intelligence),18502.0,21493.0,20753.0,30404.0,26889.0,29456.0,24409.0,999999.0,999999.0,999999.0,65685.0,999999.0,27429,FW:16287
+2025,1,"St Josephs College of Engineering and 
+Technology Palai",Computer Science & Engineering (Artificial Intelligence),20665.0,24035.0,24038.0,29643.0,999999.0,30813.0,22065.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:14856
+2025,1,"SNM Institute of Management and 
+Technology Ernakulam",Computer Science & Engineering (Artificial Intelligence),37638.0,42933.0,45168.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,52283.0,59201.0,999999.0,-,FW:33125
+2025,1,T K M Institute of Technology Kollam,Computer Science & Engineering (Artificial Intelligence),22019.0,29080.0,24778.0,22096.0,61175.0,999999.0,24273.0,35518.0,999999.0,999999.0,57491.0,999999.0,-FW:12948,
+2025,1," Government Engineering College, 
+Wayanad",Civil and Environmental Engineering,19674.0,22736.0,21540.0,999999.0,999999.0,23028.0,19734.0,999999.0,999999.0,999999.0,56075.0,999999.0,46967,FW:16655
+2025,1,"Holy Grace Academy of Engineering
+Thrissur",Civil and Environmental Engineering,60842.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," T K M College of Engineering, Kollam",Electrical and Computer Engineering,2902.0,4381.0,3946.0,8783.0,11417.0,7883.0,4633.0,999999.0,23411.0,63315.0,33212.0,999999.0,3479,
+2025,1," College of Engineering, 
+Thiruvananthapuram",Electrical and Computer Engineering,1502.0,2297.0,2073.0,5037.0,5202.0,1904.0,2280.0,6167.0,8090.0,10172.0,17675.0,999999.0,4522,
+2025,1,"College of Engineering Kidangoor, 
+KOTTAYAM",Electrical and Computer Engineering,39783.0,45813.0,46977.0,51840.0,999999.0,999999.0,51887.0,999999.0,999999.0,999999.0,62679.0,999999.0,-,
+2025,1,"M. Dasan Institute of Technology, 
+Kozhikode",Electrical and Computer Engineering,67111.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Mar Baselios College of Engineering and 
+Technology, Thiruvananthapuram",Electrical and Computer Engineering,24257.0,30880.0,28578.0,28372.0,999999.0,26179.0,30817.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"M E A Engineering College, Vengoor",Electrical and Computer Engineering,53544.0,999999.0,53671.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Toc H Institute of Science and Technology, 
+Ernakulam",Electrical and Computer Engineering,44287.0,49272.0,47175.0,50914.0,66841.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Amal Jyothi College of Engineering, Kottayam",Food Technology,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,"ICCS College of Engineering and Management, Thrissur",Food Technology,65815.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Ilahia College of Engineering and Technology, Ernakulam",Food Technology,49056.0,999999.0,55976.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Musaliar College Of Engineering, Thiruvananthapuram",Food Technology,58526.0,999999.0,62840.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,67306.0,999999.0,-,
+2025,1,"Saintgits College of Engineering, Kottayam",Food Technology,44777.0,55881.0,60496.0,54450.0,999999.0,49944.0,57503.0,999999.0,999999.0,999999.0,65658.0,999999.0,-,
+2025,1,"Sree Buddha College of Engineering, Alappuzha",Food Technology,62690.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"T K M Institute of Technology, Kollam",Food Technology,36274.0,51852.0,38128.0,51465.0,52737.0,999999.0,42726.0,999999.0,999999.0,999999.0,66701.0,999999.0,-,
+2025,1,"Verghese Kurien Institute of Dairy & Food Technology, Mannuthy, Thrissur",Food Technology,16609.0,19534.0,17097.0,31800.0,24751.0,27206.0,20974.0,999999.0,999999.0,999999.0,42747.0,999999.0,26517,
+2025,1,"KUFOS, School of Ocean Engineering and Underwater Technology, Ernakulam",Food Technology,20529.0,22803.0,23930.0,29202.0,32168.0,29136.0,27032.0,999999.0,999999.0,999999.0,49901.0,999999.0,59552,
+2025,1,"Kelappaji College of Agricultural Engineering and Food Technology, Tavanur",Food Technology,21782.0,28311.0,24674.0,33327.0,39228.0,34158.0,25374.0,44335.0,999999.0,50598.0,52220.0,999999.0,50791,
+2025,1,"N S S College of Engineering, Palakkad",Instrumentation & Control Engg,12809.0,14949.0,13447.0,43350.0,60650.0,13690.0,14541.0,999999.0,39845.0,999999.0,56562.0,999999.0,25718,FW:10364
+2025,1," SNM Institute of Management and 
+Technology, Ernakula",Instrumentation & Control Engg,50758.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," College of Engineering, 
+Thiruvananthapuram",Industrial Engineering,7363.0,8435.0,8349.0,11720.0,18397.0,9075.0,12658.0,9081.0,24905.0,999999.0,27331.0,999999.0,14883,
+2025,1,"Government Engineering College, Idukki",Information Technology,10480.0,19826.0,16327.0,42365.0,35217.0,20763.0,29970.0,31422.0,55298.0,999999.0,53871.0,999999.0,44932,
+2025,1," Government Engineering College, Palakkad",Information Technology,10384.0,12160.0,10827.0,21542.0,17293.0,10593.0,10696.0,46318.0,29454.0,999999.0,43166.0,999999.0,17621,
+2025,1," Government Engineering College Barton 
+Hill, Thiruvananthapur",Information Technology,6675.0,8522.0,7172.0,14028.0,28054.0,9289.0,9507.0,999999.0,999999.0,999999.0,32484.0,999999.0,10786,
+2025,1,"LBS College of Engineering, Kasaragod",Information Technology,28802.0,33579.0,30520.0,999999.0,999999.0,36076.0,29776.0,999999.0,999999.0,999999.0,60876.0,999999.0,51441,
+2025,1," LBS Institute of Technology for Women, 
+Thiruvananthapuram",Information Technology,18458.0,24313.0,19476.0,36509.0,999999.0,999999.0,22748.0,999999.0,999999.0,999999.0,52522.0,999999.0,36566,
+2025,1," College of Engineering,Thalassery, Kannur",Information Technology,29612.0,31594.0,31381.0,999999.0,63341.0,46518.0,35298.0,999999.0,999999.0,999999.0,67274.0,999999.0,43047,
+2025,1," University College of Engineering, 
+Kariavattom, Thiruvananthapuram",Information Technology,34417.0,42588.0,36120.0,34585.0,999999.0,34575.0,35125.0,36633.0,65192.0,999999.0,63578.0,52167.0, 55720,
+2025,1,"College of Engineering, Vadakara",Information Technology,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,"KMCT College of Engineering, Kozhikode",Information Technology,49982.0,57837.0,50581.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"M E A Engineering College, Vengoor",Information Technology,40924.0,57201.0,41724.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Rajagiri School of Engineering and 
+Technology, Ernakulam",Information Technology,11033.0,13036.0,13706.0,21259.0,999999.0,22381.0,12370.0,999999.0,999999.0,999999.0,66330.0,999999.0,-,
+2025,1,"Toc H Institute of Science and Technology, 
+Ernakulam",Information Technology,31085.0,42257.0,31888.0,39434.0,999999.0,999999.0,46341.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Viswajyothi College of Engineering and 
+Technology, Ernakulam",Information Technology,35811.0,38474.0,40239.0,47951.0,999999.0,999999.0,45152.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Government Engineering College, Idukki",Mechanical Engineering,999999.0,21544.0,17491.0,48282.0,53746.0,21944.0,34024.0,34468.0,47985.0,999999.0,58677.0,999999.0,55459,
+2025,1,"N S S College of Engineering, Palakkad",Mechanical Engineering,11136.0,14022.0,14048.0,26971.0,43730.0,14111.0,14499.0,38331.0,32505.0,999999.0,48188.0,49464.0,20755,
+2025,1,"Government Engineering College, Palakkad",Mechanical Engineering,10473.0,18219.0,15645.0,29016.0,47956.0,17789.0,16873.0,47284.0,999999.0,999999.0,44767.0,999999.0,24348,FW:11776
+2025,1,"Government Engineering College, Thrissur",Mechanical Engineering,4626.0,6303.0,5742.0,15943.0,17990.0,8025.0,5427.0,16853.0,14788.0,49915.0,26095.0,63921.0,10879,"FW:3993, PI:11"
+2025,1,"T K M College of Engineering, Kollam ",Mechanical Engineering,7233.0,8239.0,8186.0,17070.0,24048.0,10346.0,9062.0,33515.0,21503.0,61910.0,34654.0,64343.0,-,"CC:3, FW:5553"
+2025,1,"  Government Engineering College Barton 
+Hill, Thiruvananthapuram Hill",Mechanical Engineering,8986.0,9790.0,11066.0,18459.0,34763.0,11838.0,10463.0,15664.0,25400.0,46030.0,38284.0,999999.0,14003,FW:8405
+2025,1,"College of Engineering, Adoor",Mechanical Engineering,28108.0,33218.0,30944.0,59894.0,64481.0,29098.0,31242.0,999999.0,999999.0,999999.0,66740.0,999999.0,45355,"FW:22122, MG:42943"
+2025,1,"LBS College of Engineering, Kasaragod",Mechanical Engineering,35276.0,39526.0,36805.0,999999.0,65897.0,35530.0,35862.0,999999.0,58604.0,999999.0,67417.0,999999.0,66100,
+2025,1,"Model Engineering College, Ernakulam",Mechanical Engineering,9161.0,10135.0,10022.0,23301.0,26637.0,10370.0,12102.0,999999.0,999999.0,999999.0,44121.0,999999.0,16814,"FW:8343, MG:11700"
+2025,1," College of Engineering, Munnar",Mechanical Engineering,46954.0,47646.0,53097.0,61828.0,999999.0,53817.0,55411.0,999999.0,999999.0,999999.0,61384.0,999999.0,-,MG:58823
+2025,1,"College of Engineering Perumon, Kollam",Mechanical Engineering,34597.0,39856.0,37099.0,41604.0,60849.0,35254.0,40940.0,53969.0,999999.0,999999.0,67120.0,999999.0,44979,FW:28724
+2025,1," "" College of Engineering and Management Punnnapra""",Mechanical Engineering,58773.0,63330.0,67070.0,65717.0,999999.0,60046.0,67221.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"College of Engineering,Thalassery, Kannur",Mechanical Engineering,28835.0,33199.0,34121.0,43635.0,999999.0,28867.0,34579.0,999999.0,60279.0,999999.0,67083.0,999999.0,67353,FW:19908
+2025,1,"  Al-Azhar College of Engineering and 
+Technology, Idukki",Mechanical Engineering,53548.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Al-Ameen Engineering College, Palakkad",Mechanical Engineering,64800.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Albertian Institute of Science and 
+Technology, Koch",Mechanical Engineering,58859.0,999999.0,62768.0,62177.0,999999.0,999999.0,63907.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:48155
+2025,1,"  Rajadhani Institute of Science and 
+Technology, Palakkad",Mechanical Engineering,59522.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Adi Shankara Institute of Engineering and 
+Technology, Ernakulam",Mechanical Engineering,37351.0,47103.0,46506.0,62461.0,58872.0,41326.0,38631.0,999999.0,999999.0,999999.0,66062.0,999999.0,53275,FW:28962
+2025,1,"  Ahalia School of Engineering and 
+Technology, Palakkad",Mechanical Engineering,59115.0,63580.0,64014.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:48863
+2025,1,"Bishop Jerome Institute, Kollam",Mechanical Engineering,56127.0,61919.0,62400.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:55023
+2025,1,"  Baselios Mathews II College of Engineering, Kollam",Mechanical Engineering,60827.0,999999.0,61266.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:33912
+2025,1,"Christ College of Engineering, Thrissur",Mechanical Engineering,28900.0,35451.0,34345.0,55331.0,47359.0,999999.0,30568.0,999999.0,999999.0,999999.0,67463.0,999999.0,-,FW:24134
+2025,1,"  Carmel College of Engineering and 
+Technology,Alappuzha",Mechanical Engineering,48838.0,55080.0,64606.0,49977.0,999999.0,51266.0,55406.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:34562
+2025,1," ICCS College of Engineering and 
+Management, Thrissur",Mechanical Engineering,52376.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Eranad Knowledge City Technical 
+Campus, Malappuram",Mechanical Engineering,62537.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Federal Institute of Science and 
+Technology, Ernakulam",Mechanical Engineering,23401.0,26221.0,29257.0,38438.0,52467.0,24907.0,24864.0,999999.0,999999.0,58748.0,63271.0,999999.0,37469,FW:19354
+2025,1," Ilahia College of Engineering and 
+Technology, Ernakulam",Mechanical Engineering,57768.0,999999.0,58842.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,66951.0,999999.0,-,FW:38660
+2025,1,"I E S College of Engineering, Thrissur ",Mechanical Engineering,66332.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Jai Bharath College of Management and 
+Engineering Technology, Ernakulam",Mechanical Engineering,63966.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Jyothi Engineering College, Thrissur ",Mechanical Engineering,41543.0,45680.0,44012.0,60689.0,999999.0,44514.0,49161.0,999999.0,999999.0,999999.0,65941.0,999999.0,-,FW:36082
+2025,1,"John Cox Memorial C S I Institute of Technology, Thiruvananthapuram",Mechanical Engineering,65969.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Kottayam Institute of Technology and 
+Science, Kottayam",Mechanical Engineering,67064.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"KMCT College of Engineering, Kozhikode",Mechanical Engineering,59980.0,62992.0,63241.0,999999.0,999999.0,999999.0,60823.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"K M E A Engineering College, Cochin",Mechanical Engineering,58244.0,999999.0,64595.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:41782
+2025,1,"  Lourdes Matha College of Science and Technology, Thiruvananthapuram",Mechanical Engineering,65770.0,67333.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Mar Baselios Christian College of 
+Engineering and Technology,Idukk",Mechanical Engineering,61765.0,63062.0,62066.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Mar Baselios Institute of Technology and 
+Science, Ernakulam",Mechanical Engineering,38636.0,51476.0,49084.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Mar Baselios College of Engineering and 
+Technology, Thiruvananthapuram",Mechanical Engineering,33304.0,49316.0,41662.0,57021.0,999999.0,37397.0,34979.0,999999.0,999999.0,999999.0,54138.0,999999.0,-,FW:27079
+2025,1," Musaliar College of Engineering and 
+Technology, Pathanamthitta",Mechanical Engineering,66474.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:54956
+2025,1,"  Mohandas College of Engineering and 
+Technology, Thiruvananthapuram",Mechanical Engineering,59141.0,999999.0,59506.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"M E A Engineering College, Vengoor",Mechanical Engineering,42982.0,999999.0,43830.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"MES College of Engineering and Technology, Ernakulam",Mechanical Engineering,59775.0,999999.0,62586.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,62132.0,999999.0,-,FW:50712
+2025,1,"  MES Institute of Technology and 
+Management, Kollam",Mechanical Engineering,66190.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Mets School of Engineering, Thrissur ",Mechanical Engineering,61385.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"MGM College of Engineering & 
+Technology, Ernakulam",Mechanical Engineering,67212.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Saintgits College of Engineering, Kottayam ",Mechanical Engineering,33048.0,46994.0,43298.0,67483.0,38890.0,42735.0,34543.0,999999.0,999999.0,999999.0,66171.0,999999.0,-,FW:34349
+2025,1,"ACE College Of Engineering,Thiruvananthapuram",Mechanical Engineering,66959.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Malabar Institute of Technology, Kannur",Mechanical Engineering,66398.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Muthoot Institute of Technology and 
+Science,Ernakulam",Mechanical Engineering,20591.0,22168.0,22269.0,39460.0,42846.0,28492.0,33003.0,999999.0,999999.0,999999.0,66544.0,999999.0,27753,FW:17045
+2025,1,"  Nirmala College of Engineering 
+Technology and Management, Thirissur",Mechanical Engineering,66141.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  P A Aziz College of Engineering and 
+Technology, Thiruvananthapuram",Mechanical Engineering,65083.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Royal College of Engineering and 
+Technology, Thrissur",Mechanical Engineering,66614.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Rajagiri School of Engineering and 
+Technology, Ernakulam",Mechanical Engineering,18328.0,21059.0,19822.0,34686.0,33382.0,30268.0,24937.0,54116.0,51993.0,999999.0,61260.0,999999.0,-,FW:19114
+2025,1," Rajadhani Institute of Engineering and 
+Technology, Thiruvananthapuram",Mechanical Engineering,53000.0,67319.0,64075.0,999999.0,999999.0,62450.0,62482.0,999999.0,999999.0,999999.0,999999.0,999999.0,65278,
+2025,1," SCMS School of Engineering and 
+Technology, Ernakulam",Mechanical Engineering,31407.0,41830.0,32385.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,48873,FW:30585
+2025,1," Sarabhai Institute of Science and 
+Technology, Thiruvananthapuram",Mechanical Engineering,66775.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  St Josephs College of Engineering and 
+Technology, Palai",Mechanical Engineering,36701.0,45971.0,48171.0,63697.0,999999.0,43702.0,37783.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:35617
+2025,1," Sree Narayana Guru College of 
+Engineering and Technology, Kannur",Mechanical Engineering,59719.0,59922.0,999999.0,999999.0,999999.0,60253.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,60402,FW:48724
+2025,1,"  Sree Narayana Gurukulam College of 
+Engineering, Ernakulam",Mechanical Engineering,67244.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:49271
+2025,1,"  SNM Institute of Management and 
+Technology, Ernakulam",Mechanical Engineering,67371.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:58674
+2025,1,"  Sreepathy Institute of Management and 
+Technology, Palakkad",Mechanical Engineering,63694.0,67075.0,999999.0,999999.0,999999.0,999999.0,64524.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," St Thomas Colllege of Engineering and 
+Technology, Alappuzha",Mechanical Engineering,66999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:41295
+2025,1,"  St. Thomas Institute For Science and 
+Technology, Thiruvananthapuram",Mechanical Engineering,61520.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:38483
+2025,1," St.Thomas College of Engineering and 
+Technology,Kannur",Mechanical Engineering,56500.0,56584.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:42143
+2025,1,"TOMS College of Engineering,Kottayam",Mechanical Engineering,54465.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," ""Trinity College of Engineering Thiruvananthapuram""",Mechanical Engineering,66797.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:54969
+2025,1,"Thejus Engineering College, Thrissur",Mechanical Engineering,66513.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:55356
+2025,1,"T K M Institute of Technology, Kollam",Mechanical Engineering,35292.0,41573.0,36419.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:17665
+2025,1," ""Toc H Institute of Science and Technology Ernakulam""",Mechanical Engineering,42699.0,50258.0,51766.0,43622.0,56412.0,46799.0,54552.0,999999.0,999999.0,999999.0,999999.0,999999.0,49264,FW:24034
+2025,1,"  UKF College of Engineering and 
+Technology, Kollam",Mechanical Engineering,62570.0,63779.0,66327.0,67477.0,999999.0,63929.0,63171.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:41360
+2025,1,"Universal Engineering College, Thrissur",Mechanical Engineering,63043.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:44374
+2025,1,"Vidya Academy of Science and 
+Technology, Thiruvananthapuram",Mechanical Engineering,61005.0,67232.0,999999.0,999999.0,999999.0,999999.0,63625.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:52698
+2025,1,"Vidya Academy of Science and 
+Technology, Thrissur ",Mechanical Engineering,49134.0,50368.0,55159.0,55984.0,999999.0,999999.0,51462.0,999999.0,999999.0,999999.0,999999.0,999999.0,64726,FW:36032
+2025,1,"VISAT Engineering College, Ernakulam ",Mechanical Engineering,62316.0,999999.0,64543.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Viswajyothi College of Engineering and Technology, Ernakulam",Mechanical Engineering,44215.0,50417.0,53051.0,999999.0,56819.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:34323
+2025,1,"  Valia Koonambaikulathamma College of 
+Engineering and Technology, Parippally",Mechanical Engineering,65084.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Vimal Jyothi Engineering College, Kannur",Mechanical Engineering,44281.0,48213.0,56900.0,999999.0,999999.0,999999.0,45677.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:22102
+2025,1," Mahaguru Institute of Technology, 
+Mavelikkara, Alappuzha",Mechanical Engineering,67458.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Younus College of Engineering and 
+Technology, Kollam",Mechanical Engineering,67362.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Government Engineering College, Thrissur",Production Engineering,13007.0,15096.0,13972.0,42762.0,23881.0,14223.0,16153.0,999999.0,49484.0,999999.0,49015.0,999999.0,28028,
+2025,1,"Mohandas College of Engineering and 
+Technology, Thiruvananthapuram",Bio Technology and Biochemical Engineering,42888.0,62995.0,52786.0,61055.0,44433.0,999999.0,59465.0,999999.0,999999.0,999999.0,53039.0,999999.0,52398,-
+2025,1," Sree Buddha College of Engineering, 
+Alappuzha",Bio Technology and Biochemical Engineering,38978.0,59262.0,61946.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,-
+2025,1," College of Engineering, Attingal",Computer Science and Engineering (Artificial Intelligence and Machine Learning),24922.0,29704.0,26534.0,36144.0,46895.0,30669.0,27298.0,35362.0,44859.0,999999.0,63418.0,999999.0,39742,
+2025,1,"College of Engineering,Kottarakkara, 
+Kollam",Computer Science and Engineering (Artificial Intelligence and Machine Learning),35458.0,38784.0,42002.0,50279.0,50683.0,37718.0,35790.0,999999.0,999999.0,999999.0,67163.0,999999.0,51364,
+2025,1,"College of Engineering,Chengannoor",Computer Science and Engineering (Artificial Intelligence and Machine Learning),11315.0,13263.0,11676.0,11441.0,21415.0,999999.0,13014.0,999999.0,999999.0,999999.0,42410.0,999999.0,14617,
+2025,1,"S C T College of Engineering, 
+Thiruvananthapuram",Computer Science and Engineering (Artificial Intelligence and Machine Learning),6703.0,7983.0,7825.0,9105.0,999999.0,9677.0,8136.0,11442.0,999999.0,33210.0,33627.0,999999.0,10866,
+2025,1," Albertian Institute of Science and 
+Technology, Kochi",Computer Science and Engineering (Artificial Intelligence and Machine Learning),34357.0,36377.0,38041.0,35109.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,55657.0,999999.0,-,
+2025,1," Rajadhani Institute of Science and 
+Technology, Palakkad",Computer Science and Engineering (Artificial Intelligence and Machine Learning),67028.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Mentor Academy for Design 
+Entrepreneurship Innovation and 
+Technology , Ettapilly, Ernakulam",Computer Science and Engineering (Artificial Intelligence and Machine Learning),65417.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"John Cox Memorial C S I Institute of 
+Technology, Thiruvananthapuram",Computer Science and Engineering (Artificial Intelligence and Machine Learning),54471.0,55682.0,57266.0,999999.0,999999.0,999999.0,58733.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," KVM College of Engineering and 
+Information Technology, Alappuzha",Computer Science and Engineering (Artificial Intelligence and Machine Learning),67264.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"M E A Engineering College, Vengoor",Computer Science and Engineering (Artificial Intelligence and Machine Learning),27492.0,59621.0,27711.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,"Nehru College of Engineering and 
+Research Centre, Thrissur",Computer Science and Engineering (Artificial Intelligence and Machine Learning),38558.0,42854.0,45445.0,999999.0,999999.0,51375.0,42552.0,999999.0,999999.0,999999.0,44796.0,999999.0,56071,
+2025,1,"Rajadhani Institute of Engineering and 
+Technology, Thiruvananthapuram",Computer Science and Engineering (Artificial Intelligence and Machine Learning),39753.0,46567.0,43152.0,42231.0,999999.0,999999.0,47116.0,66882.0,999999.0,999999.0,53824.0,999999.0,66015,
+2025,1,"Sree Buddha College of Engineering, 
+Alappuzha",Computer Science and Engineering (Artificial Intelligence and Machine Learning),35223.0,39357.0,46819.0,999999.0,62506.0,39983.0,50399.0,999999.0,999999.0,999999.0,59236.0,999999.0,44661,
+2025,1," St Thomas Colllege of Engineering and 
+Technology, Alappuzha",Computer Science and Engineering (Artificial Intelligence and Machine Learning),51756.0,63221.0,59874.0,999999.0,999999.0,56931.0,63343.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," University College of 
+Engineering,Thodupuzha",Computer Science and Engineering (Cyber Security),42849.0,49322.0,47739.0,51013.0,57262.0,59118.0,53738.0,999999.0,999999.0,999999.0,65107.0,999999.0,62448,FW:25196
+2025,1,"  Al-Azhar College of Engineering and 
+Technology, Idukki",Computer Science and Engineering (Cyber Security),63956.0,999999.0,66783.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Al-Ameen Engineering College, Palakkad",Computer Science and Engineering (Cyber Security),62668.0,999999.0,64335.0,999999.0,999999.0,999999.0,64379.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Rajadhani Institute of Science and 
+Technology, Palakkad",Computer Science and Engineering (Cyber Security),67061.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  MGM TECHNOLOGICAL 
+CAMPUS,Valanchery",Computer Science and Engineering (Cyber Security),999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:53159
+2025,1,"Mentor Academy for Design 
+Entrepreneurship Innovation and 
+Technology , Ettapilly, Ernakulam",Computer Science and Engineering (Cyber Security),66418.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Eranad Knowledge City Technical 
+Campus, Malappuram",Computer Science and Engineering (Cyber Security),61418.0,999999.0,61671.0,999999.0,999999.0,65788.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  Ilahia College of Engineering and 
+Technology, Ernakulam",Computer Science and Engineering (Cyber Security),50753.0,62965.0,52529.0,999999.0,999999.0,58874.0,62693.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:40732
+2025,1,"  Jai Bharath College of Management and 
+Engineering Technology, Ernakulam",Computer Science and Engineering (Cyber Security),66976.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Jawaharlal College of Engineering and 
+Technology, Palakkad",Computer Science and Engineering (Cyber Security),41628.0,50569.0,48948.0,999999.0,999999.0,60986.0,51339.0,999999.0,999999.0,999999.0,50408.0,999999.0,52095,
+2025,1," Jyothi Engineering College, Thrissur ",Computer Science and Engineering (Cyber Security),30082.0,35037.0,36147.0,49094.0,57605.0,45815.0,30352.0,999999.0,999999.0,999999.0,41574.0,999999.0,-,FW:24185
+2025,1,"KMCT Institute of Emerging Technology and Management, Mukkam, Kozhikode",Computer Science and Engineering (Cyber Security),47870.0,62551.0,48646.0,999999.0,999999.0,60454.0,56649.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:26655
+2025,1,"  KVM College of Engineering and 
+Information Technology, Alappuzha",Computer Science and Engineering (Cyber Security),30377.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," M E S College of Engineering, Kuttippuram ",Computer Science and Engineering (Cyber Security),24929.0,36395.0,25670.0,999999.0,999999.0,999999.0,30555.0,999999.0,999999.0,999999.0,62999.0,999999.0,-,FW:17499
+2025,1,"MGM College of Engineering & Technology, Ernakulam",Computer Science and Engineering (Cyber Security),64781.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Malabar Institute of Technology, Kannur ",Computer Science and Engineering (Cyber Security),66564.0,66955.0,66874.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Muthoot Institute of Technology and Science,Ernakulam",Computer Science and Engineering (Cyber Security),11826.0,13992.0,12414.0,15748.0,999999.0,999999.0,12823.0,40361.0,25082.0,41650.0,59528.0,999999.0,20457,FW:12088
+2025,1," Royal College of Engineering and 
+Technology, Thrissur",Computer Science and Engineering (Cyber Security),64234.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:47100
+2025,1," Rajadhani Institute of Engineering and 
+Technology, Thiruvananthapuram",Computer Science and Engineering (Cyber Security),45289.0,47866.0,51605.0,58240.0,999999.0,63775.0,53584.0,999999.0,999999.0,999999.0,65166.0,999999.0,58581,FW:16842
+2025,1,"  St Josephs College of Engineering and 
+Technology, Palai",Computer Science and Engineering (Cyber Security),24221.0,27446.0,31603.0,45382.0,999999.0,999999.0,27778.0,999999.0,999999.0,999999.0,49818.0,999999.0,-,FW:25343
+2025,1," Sree Narayana Gurukulam College of 
+Engineering, Ernakulam",Computer Science and Engineering (Cyber Security),43845.0,47584.0,49358.0,59353.0,999999.0,45723.0,50397.0,999999.0,999999.0,999999.0,60710.0,999999.0,50221,FW:32266
+2025,1,"  SNM Institute of Management and 
+Technology, Ernakulam",Computer Science and Engineering (Cyber Security),57701.0,60267.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"  UKF College of Engineering and 
+Technology, Kollam",Computer Science and Engineering (Cyber Security),57755.0,66393.0,57832.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,61181,FW:48472
+2025,1,"  Valia Koonambaikulathamma College of 
+Engineering and Technology, Parippally",Computer Science and Engineering (Cyber Security),66570.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:42742
+2025,1,"Vimal Jyothi Engineering College, Kannur",Computer Science and Engineering (Cyber Security),37896.0,42904.0,45069.0,999999.0,999999.0,56768.0,38742.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,FW:16786
+2025,1,"Model Engineering College, Ernakulam",Electronics & Biomedical Engg,7903.0,10100.0,10060.0,18721.0,999999.0,999999.0,10818.0,25934.0,999999.0,42419.0,39324.0,999999.0,16509,
+2025,1," College of Engineering Perumon, Kollam",Electronics and Computer Engineering,28986.0,33423.0,32395.0,32087.0,999999.0,999999.0,39205.0,999999.0,999999.0,999999.0,66774.0,999999.0,38364,
+2025,1,"Saintgits College of Engineering, Kottayam",Electronics and Computer Engineering,25637.0,35110.0,39132.0,61478.0,999999.0,999999.0,45480.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Model Engineering College, Ernakulam",Electronics Engineering (VLSI Design & Technology),4844.0,5782.0,6276.0,6723.0,999999.0,999999.0,5281.0,999999.0,35017.0,999999.0,43595.0,999999.0,7966,
+2025,1,"Saintgits College of Engineering, Kottayam",Electronics Engineering (VLSI Design & Technology),40010.0,48367.0,46946.0,58503.0,999999.0,999999.0,46601.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"SCMS School of Engineering and 
+Technology, Ernakulam",Electronics Engineering (VLSI Design & Technology),34401.0,43130.0,37812.0,61845.0,999999.0,999999.0,61639.0,999999.0,999999.0,999999.0,999999.0,999999.0,56493,
+2025,1,"Sree Narayana Gurukulam College of 
+Engineering, Ernakulam",Electronics Engineering (VLSI Design & Technology),66604.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Sreepathy Institute of Management and 
+Technology, Palakkad",Electronics Engineering (VLSI Design & Technology),65446.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," University College of 
+Engineering,Thodupuzha",Polymer Engg,66536.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Institute of Engineering and Technology, 
+Malappuram",Printing Technology,56971.0,62737.0,62358.0,62545.0,999999.0,999999.0,59299.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Ilahia College of Engineering and 
+Technology, Ernakulam",B.Tech Agricultural Engineering,39029.0,56140.0,49539.0,999999.0,999999.0,999999.0,62628.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Jawaharlal College of Engineering and 
+Technology, Palakkad",B.Tech Agricultural Engineering,59104.0,999999.0,63414.0,999999.0,999999.0,62741.0,61485.0,999999.0,999999.0,999999.0,61433.0,999999.0,-,
+2025,1," P A Aziz College of Engineering and 
+Technology, Thiruvananthapuram",B.Tech Agricultural Engineering,66302.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1," St Thomas Colllege of Engineering and 
+Technology, Alappuzha",B.Tech Agricultural Engineering,61867.0,62081.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,65731.0,999999.0,-,
+2025,1,"Jawaharlal College of Engineering and 
+Technology, Palakkad",Aeronautical Engineering,33105.0,44976.0,43683.0,63268.0,999999.0,999999.0,44213.0,999999.0,999999.0,999999.0,53057.0,999999.0,48104,
+2025,1," ACE College Of Engineering, 
+Thiruvananthapuram",Aeronautical Engineering,37399.0,45264.0,43207.0,999999.0,999999.0,60437.0,39095.0,999999.0,999999.0,999999.0,65239.0,999999.0,-,
+2025,1," Mount Zion College of Engineering, 
+Pathanamthitta",Aeronautical Engineering,44825.0,49646.0,45149.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,57020.0,999999.0,999999.0,-,
+2025,1,"Rajadhani Institute of Engineering and 
+Technology, Thiruvananthapuram",Aeronautical Engineering,38498.0,43277.0,44703.0,45604.0,44085.0,52569.0,48554.0,999999.0,999999.0,999999.0,64136.0,999999.0,62089,
+2025,1," TOMS College of Engineering,Kottayam",Aeronautical Engineering,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1," Al-Azhar College of Engineering and 
+Technology, Idukki",Automobile Engineering,67386.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Kottayam Institute of Technology and 
+Science, Kottayam",Automobile Engineering,66911.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"KMCT College of Engineering, Kozhikode",Automobile Engineering,57096.0,61723.0,60068.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"SCMS School of Engineering and 
+Technology, Ernakulam",Automobile Engineering,54702.0,59216.0,54895.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,59661,
+2025,1,"Vimal Jyothi Engineering College, KannuR",Computer Science & Engineering and Business Systems,45618.0,47098.0,51001.0,999999.0,999999.0,999999.0,51763.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Al-Azhar College of Engineering and 
+Technology, Idukki",Bio Medical Engineering,65650.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"KMCT College of Engineering for Women, 
+Kozhikode",Bio Medical Engineering,34211.0,39522.0,45837.0,999999.0,999999.0,43541.0,38473.0,999999.0,999999.0,999999.0,47901.0,999999.0,-,
+2025,1,"Musaliar College Of Engineering, 
+Thiruvananthapuram",Bio Medical Engineering,64923.0,65271.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Malabar College of Engineering and 
+Technology, Thrissur",Bio Medical Engineering,46269.0,60400.0,50615.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,62281,
+2025,1," Rajadhani Institute of Engineering and 
+Technology, Thiruvananthapuram",Bio Medical Engineering,35180.0,50979.0,47033.0,54984.0,40415.0,45013.0,40589.0,999999.0,999999.0,999999.0,60709.0,999999.0,44550,
+2025,1," Sahrdaya College of Engineering and 
+Technology, Thrissur",Bio Medical Engineering,27959.0,45001.0,34165.0,999999.0,40892.0,999999.0,32517.0,999999.0,999999.0,999999.0,66913.0,999999.0,-,
+2025,1," T K M Institute of Technology, Kollam",Bio Medical Engineering,20283.0,28551.0,23107.0,42322.0,999999.0,40845.0,21409.0,45690.0,999999.0,999999.0,54707.0,999999.0,-,
+2025,1,"John Cox Memorial C S I Institute of 
+Technology, Thiruvananthapuram",Biomedical & Robotic Engineering,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,"Mets School of Engineering, Thrissur",Bio Technology,36858.0,54057.0,55950.0,999999.0,38145.0,65201.0,999999.0,999999.0,999999.0,999999.0,65513.0,999999.0,52834,
+2025,1,"Sahrdaya College of Engineering and 
+Technology, Thrissur",Bio Technology,24914.0,39364.0,38305.0,999999.0,37915.0,999999.0,59033.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Eranad Knowledge City Technical 
+Campus, Malappuram",Safety & Fire Engineering,63470.0,64813.0,999999.0,999999.0,999999.0,999999.0,64431.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"K M E A Engineering College, Cochin",Safety & Fire Engineering,61772.0,999999.0,62837.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,62942.0,999999.0,-,
+2025,1,"Mangalam College of Engineering, 
+Kottayam",Safety & Fire Engineering,55135.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Toc H Institute of Science and Technology, 
+Ernakulam",Safety & Fire Engineering,25838.0,27191.0,28034.0,999999.0,999999.0,999999.0,32549.0,999999.0,999999.0,999999.0,40493.0,999999.0,47333,
+2025,1,"Providence College of Engineering, 
+Chengannur",Computer Science & Engineering (Internet of Things & Cyber Security including Block Chain),40134.0,44074.0,41872.0,53324.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,"Mentor Academy for Design 
+Entrepreneurship Innovation and 
+Technology , Ettapilly, Ernakulam",Computer Science and Engineering (Artificial Intelligence and Data Science),999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,"Amal Jyothi College of Engineering, 
+Kottayam",Metallurgical and Materials Engineering,35687.0,62208.0,52410.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Jyothi Engineering College, Thrissur",Mechatronics Engineering,42037.0,56236.0,55016.0,999999.0,999999.0,58789.0,43505.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," Malabar College of Engineering and 
+Technology, Thrissur",Mechatronics Engineering,62101.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1," ACE College Of Engineering, 
+Thiruvananthapuram",Mechatronics Engineering,64838.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Nehru College of Engineering and 
+Research Centre, Thrissur",Mechatronics Engineering,64531.0,999999.0,65603.0,999999.0,999999.0,999999.0,65076.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Nirmala College of Engineering 
+Technology and Management, Thirissur",Mechatronics Engineering,67420.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,-,
+2025,1,"Adi Shankara Institute of Engineering and 
+Technology, Ernakulam",Robotics and Automation Engineering,40636.0,53778.0,54382.0,50916.0,999999.0,42927.0,49543.0,67030.0,999999.0,999999.0,67321.0,999999.0,-,
+2025,1," K M E A Engineering College, Cochin",Robotics and Automation Engineering,57038.0,999999.0,58260.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,64663.0,999999.0,-,
+2025,1,"Saintgits College of Engineering, Kottayam",Robotics and Automation Engineering,42397.0,60203.0,63523.0,999999.0,999999.0,43821.0,52392.0,999999.0,54789.0,999999.0,999999.0,999999.0,-,
+2025,1," Rajadhani Institute of Engineering and 
+Technology, Thiruvananthapuram",Robotics and Automation Engineering,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,999999.0,,
+2025,1,"Toc H Institute of Science and Technology, 
+Ernakulam",Robotics and Automation Engineering,41312.0,50944.0,59747.0,54004.0,999999.0,45290.0,49365.0,999999.0,999999.0,999999.0,64417.0,999999.0,65286,
+2025,1,"Naval Arch. & Ship Building Engineering
+",Naval Arch. & Ship Building Engineering,51044.0,60810.0,66578.0,52933.0,65162.0,999999.0,59244.0,999999.0,999999.0,999999.0,65869.0,999999.0,52962,
+2025,1,"Sree Narayana Gurukulam College of 
+Engineering, Ernakulam",Naval Arch. & Ship Building Engineering,38715.0,46120.0,51338.0,53913.0,45016.0,44788.0,52371.0,999999.0,38718.0,43914.0,59861.0,999999.0,54055,
