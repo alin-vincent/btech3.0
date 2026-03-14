@@ -243,5 +243,7 @@ def predict():
 # ... (keep the rest the same) ...
 
 if __name__ == '__main__':
-    # Change 5001 to any 4-digit number you like
-    app.run(debug=True, port=5001)
+    import os
+    # Render provides a PORT environment variable. If not found, it defaults to 5000.
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host='0.0.0.0', port=port)
