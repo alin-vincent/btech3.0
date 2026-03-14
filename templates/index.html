@@ -1,1 +1,75 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEAM & LBS Predictor 2025</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        .form-card { max-width: 600px; margin: 50px auto; padding: 30px; border-radius: 15px; }
+    </style>
+</head>
+<body class="bg-light">
+
+<div class="container">
+    <div class="card shadow form-card">
+        <h2 class="text-center mb-4">College Predictor 2025</h2>
+        
+        <form action="/predict" method="POST">
+            
+            <div class="mb-3">
+                <label class="form-label fw-bold">Select Entrance Type</label>
+                <select name="exam_type" id="examType" class="form-select" onchange="toggleFields()" required>
+                    <option value="KEAM">KEAM (Engineering)</option>
+                    <option value="LBS_MCA">LBS (MCA)</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Your Rank</label>
+                <input type="number" name="rank" class="form-control" placeholder="Enter your rank" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Category</label>
+                <select name="category" class="form-select">
+                    {% for cat in categories %}
+                    <option value="{{ cat }}">{{ cat }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="mb-3" id="branchDiv">
+                <label class="form-label fw-bold">Preferred Branch</label>
+                <select name="branch" id="branchSelect" class="form-select">
+                    {% for branch in branches %}
+                    <option value="{{ branch }}">{{ branch }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 py-2">Predict My Colleges</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    function toggleFields() {
+        var examType = document.getElementById("examType").value;
+        var branchDiv = document.getElementById("branchDiv");
+        var branchSelect = document.getElementById("branchSelect");
+
+        if (examType === "LBS_MCA") {
+            branchDiv.style.display = "none";
+            branchSelect.removeAttribute("required");
+        } else {
+            branchDiv.style.display = "block";
+            branchSelect.setAttribute("required", "true");
+        }
+    }
+    window.onload = toggleFields;
+</script>
+
+</body>
+</html>
